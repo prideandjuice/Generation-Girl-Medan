@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teknologi & Innovation - Generation Girl Indonesia</title>
+    <!-- CSS Utama HARUS di load pertama -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- CSS Artikel sebagai tambahan -->
+    <link rel="stylesheet" href="artikel-teknologi.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="main-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <img src="images/GenG-logo.png" alt="Generation Girl Logo" style="height:40px;">
+                    </div>
+                    <h1 class="company-name">Generation Girl Indonesia</h1>
+                </div>
+                
+                <nav>
+                    <ul class="nav-menu">
+                        <li><a href="index.html#hero">Home</a></li>
+                        <li><a href="index.html#profile">Profile</a></li>
+                        <li><a href="index.html#visi-misi">Visi dan Misi</a></li>
+                        <li><a href="index.html#produk">Produk Kami</a></li>
+                        <li><a href="index.html#kontak">Kontak</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <!-- User Menu - hanya muncul setelah login -->
+                        <li id="userMenu" style="display: none;">
+                            <span id="welcomeText" class="welcome-text"></span>
+                            <button onclick="authSystem.logout()" id="logoutBtn" class="auth-btn logout-btn">
+                                <i class="fas fa-sign-out-alt"></i> Logout
+                            </button>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3>Artikel</h3>
+                <ul class="artikel-list">
+                    <li><a href="artikel-teknologi.html" class="active">Teknologi & Innovation</a></li>
+                    <li><a href="artikel-career.html">Career Development</a></li>
+                    <li><a href="artikel-leadership.html">Women Leadership</a></li>
+                    <li><a href="artikel-research.html">Research & Science</a></li>
+                    <li><a href="artikel-success-story.html">Success Stories</a></li>
+                    <li><a href="artikel-tips.html">Tips & Tricks STEM</a></li>
+                    <li><a href="artikel-berita.html">Berita Terkini</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <ul class="menu-links">
+                    <li><a href="index.html#gallery"><i class="fas fa-calendar-alt"></i> <span>Event</span></a></li>
+                    <li><a href="index.html#gallery"><i class="fas fa-images"></i> <span>Gallery</span></a></li>
+                    <li><a href="index.html#partners"><i class="fas fa-users"></i> <span>Klien</span></a></li>
+                    <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> <span>Login</span></a></li>
+                </ul>
+            </div>
+
+            <div class="login-section">
+                <h4><i class="fas fa-user"></i> Area Login</h4>
+                <div class="auth-buttons">
+                    <a href="login.html" class="auth-btn sign-in">
+                        <i class="fas fa-sign-in-alt"></i> Sign in
+                    </a>
+                    <a href="register.html" class="auth-btn sign-up">
+                        <i class="fas fa-user-plus"></i> Sign up
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content - Artikel -->
+        <main class="main-content">
+            <article class="article-content">
+                <div class="article-header">
+                    <span class="article-category">Teknologi & Innovation</span>
+                    <h1 class="article-title">Teknologi dan Inovasi bagi Perempuan</h1>
+                    
+                </div>
+
+            
+
+                <div class="article-body">
+                    <p class="lead">Di tengah derasnya arus teknologi yang kian menyatu dalam kehidupan modern, pertanyaan besar yang sering terlupakan adalah, siapa yang sebenarnya mendapatkan manfaat dari kemajuan ini? Ketimpangan dalam akses terhadap teknologi dan ruang digital masih menjadi tantangan besar, terutama bagi perempuan yang selama ini terpinggirkan dalam arena ini.</p>
+
+                    <h2>🌍 DigitALL: Momentum Kesetaraan Gender</h2>
+                    <p>Hari Perempuan Internasional 2023, dengan tema <strong>"DigitALL: Inovasi dan Teknologi untuk Kesetaraan Gender"</strong>, menjadi momentum penting untuk mengingatkan bahwa teknologi dapat menjadi alat pemberdayaan, tetapi juga pedang bermata dua. Tema ini tidak hanya menyoroti potensi teknologi sebagai pendobrak hambatan struktural, tetapi juga mengingatkan dunia tentang ketimpangan yang terus ada dalam akses, partisipasi, dan manfaat teknologi bagi perempuan.</p>
+
+                    <div class="stats-highlight">
+                        <h3>📊 Fakta Mengejutkan Ketimpangan Digital</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <div class="stat-number">37%</div>
+                                <div class="stat-desc">Perempuan di dunia tidak menggunakan internet</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">259 juta</div>
+                                <div class="stat-desc">Lebih sedikit perempuan yang memiliki akses internet dibanding laki-laki</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">75%</div>
+                                <div class="stat-desc">Pekerjaan masa depan akan terkait dengan STEM</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">22%</div>
+                                <div class="stat-desc">Perempuan yang mengisi posisi dalam bidang AI</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>Angka-angka ini bukan hanya statistik, tetapi potret nyata dari eksklusi sistemik yang menghalangi perempuan untuk mengembangkan keterampilan digital mereka. Padahal, dalam beberapa dekade ke depan, sekitar 75% pekerjaan akan terkait dengan STEM (sains, teknologi, teknik, dan matematika). Ironisnya, perempuan saat ini hanya mengisi 22% posisi dalam bidang kecerdasan buatan, sebuah sektor yang menjadi fondasi masa depan teknologi global.</p>
+
+                    <h2>⚖️ Ketimpangan yang Mengakar</h2>
+                    <p>Lebih jauh, ketimpangan gender ini juga mencerminkan rendahnya representasi perempuan dalam peran sebagai kreator dan pengambil keputusan di sektor teknologi. Sektor ini, yang sering dianggap netral, sebenarnya sarat dengan bias gender yang berakar dari kurangnya inklusivitas. Perempuan tidak hanya dihadapkan pada hambatan struktural, tetapi juga kekerasan berbasis gender daring yang menjadi momok tersendiri.</p>
+
+                    <blockquote>
+                        "Kekerasan berbasis gender daring sering kali tidak mendapat perhatian serius dari hukum, sehingga membuat perempuan enggan untuk terlibat lebih jauh dalam ruang digital."
+                    </blockquote>
+
+                    <h2>💪 Perempuan: Penggerak Perubahan di Era Digital</h2>
+                    <p>Namun, sejarah membuktikan bahwa perempuan mampu menjadi penggerak perubahan meski dalam ruang yang tidak selalu ramah. Dari era awal komputer hingga revolusi kecerdasan buatan, perempuan telah memberikan kontribusi besar meskipun sering kali tidak diakui. Masalahnya bukan karena perempuan tidak mampu, tetapi karena ekosistem teknologi masih menyingkirkan mereka melalui akses yang terbatas, stereotip gender, dan kurangnya representasi dalam pendidikan dan karier STEM.</p>
+
+                    <div class="innovation-examples">
+                        <h3>🚀 Inovasi Teknologi yang Memberdayakan Perempuan</h3>
+                        <div class="innovation-grid">
+                            <div class="innovation-item">
+                                <div class="innovation-icon">
+                                    <i class="fas fa-heartbeat"></i>
+                                </div>
+                                <h4>Aplikasi Kesehatan Reproduksi</h4>
+                                <p>Platform digital yang memberikan edukasi dan layanan kesehatan reproduksi yang aman dan mudah diakses</p>
+                            </div>
+                            <div class="innovation-item">
+                                <div class="innovation-icon">
+                                    <i class="fas fa-graduation-cap"></i>
+                                </div>
+                                <h4>Platform Pendidikan Daring</h4>
+                                <p>Sistem pembelajaran online yang memungkinkan perempuan mengakses pendidikan berkualitas dari mana saja</p>
+                            </div>
+                            <div class="innovation-item">
+                                <div class="innovation-icon">
+                                    <i class="fas fa-code"></i>
+                                </div>
+                                <h4>Program Coding untuk Perempuan</h4>
+                                <p>Bootcamp dan kursus pemrograman khusus yang mendorong partisipasi perempuan di bidang teknologi</p>
+                            </div>
+                            <div class="innovation-item">
+                                <div class="innovation-icon">
+                                    <i class="fas fa-coins"></i>
+                                </div>
+                                <h4>Fintech Inklusif</h4>
+                                <p>Layanan perbankan digital yang memungkinkan perempuan di daerah terpencil mengakses pinjaman mikro</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2>🛡️ Perlindungan di Ruang Digital</h2>
+                    <p>Perubahan tidak bisa hanya mengandalkan teknologi semata. Akses perempuan terhadap ruang digital harus dibarengi dengan perlindungan hak-hak mereka, terutama dalam menghadapi ancaman kekerasan berbasis gender daring. Agenda Hari Perempuan Internasional 2023 juga menggarisbawahi pentingnya partisipasi perempuan dalam ekonomi digital yang lebih inklusif.</p>
+
+                    <div class="protection-measures">
+                        <h3>🔒 Langkah Perlindungan yang Diperlukan</h3>
+                        <ul class="protection-list">
+                            <li><strong>Regulasi Kekerasan Daring:</strong> Undang-undang yang tegas untuk melindungi perempuan dari cyberbullying dan harassment</li>
+                            <li><strong>Platform Aman:</strong> Fitur keamanan yang responsif gender di semua platform digital</li>
+                            <li><strong>Edukasi Digital:</strong> Program literasi digital yang mencakup aspek keamanan dan privasi</li>
+                            <li><strong>Support System:</strong> Layanan konseling dan dukungan untuk korban kekerasan digital</li>
+                        </ul>
+                    </div>
+
+                    <h2>🌟 Teknologi sebagai Alat Pemberdayaan</h2>
+                    <p>Dengan pendekatan yang responsif gender, teknologi dapat menjadi alat untuk memberdayakan perempuan, memberikan mereka ruang untuk mengadvokasi isu-isu penting, membangun bisnis, hingga berpartisipasi aktif dalam pembangunan komunitas mereka.</p>
+
+                    <p>Menyediakan akses yang setara terhadap teknologi tidak hanya soal kemampuan teknis, tetapi juga soal membuka peluang. Ketika perempuan memiliki kesempatan yang sama untuk menggunakan teknologi, mereka dapat menjadi agen perubahan yang mempercepat pencapaian Tujuan Pembangunan Berkelanjutan Agenda 2030.</p>
+
+                    <h2>⚠️ Waspada Terhadap Risiko Digital</h2>
+                    <p>Akan tetapi, dunia juga harus waspada terhadap risiko revolusi digital yang justru melanggengkan pola ketidaksetaraan yang sudah ada. Ketimpangan digital adalah masalah yang tidak hanya membatasi perempuan secara individu, tetapi juga menimbulkan dampak sosial dan ekonomi yang luas.</p>
+
+                    <div class="impact-analysis">
+                        <h3>📈 Dampak Ketimpangan Digital</h3>
+                        <div class="impact-cards">
+                            <div class="impact-card">
+                                <h4>💼 Ekonomi</h4>
+                                <p>Kehilangan potensi SDM perempuan di sektor teknologi yang mengakibatkan kerugian ekonomi triliunan rupiah</p>
+                            </div>
+                            <div class="impact-card">
+                                <h4>🏛️ Sosial</h4>
+                                <p>Solusi teknologi yang tidak sensitif gender karena kurangnya representasi perempuan dalam pengembangan</p>
+                            </div>
+                            <div class="impact-card">
+                                <h4>🔬 Inovasi</h4>
+                                <p>Berkurangnya keragaman perspektif yang menghambat inovasi dan kreativitas dalam teknologi</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2>🎯 Aksi Menuju Kesetaraan Digital</h2>
+                    <p>Kini, saatnya semua pihak dari pemerintah, sektor swasta, hingga masyarakat sipil berkomitmen untuk menjadikan teknologi sebagai ruang yang inklusif dan setara. Pendidikan digital, dukungan terhadap karier STEM bagi perempuan, serta regulasi untuk melindungi mereka dari kekerasan daring harus menjadi prioritas.</p>
+
+                    <div class="action-plan">
+                        <h3>📋 Rencana Aksi Konkret</h3>
+                        <div class="action-steps">
+                            <div class="action-step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Pendidikan Digital Inklusif</h4>
+                                    <p>Program literasi digital yang dirancang khusus untuk kebutuhan perempuan di berbagai tingkat usia dan latar belakang</p>
+                                </div>
+                            </div>
+                            <div class="action-step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Dukungan Karier STEM</h4>
+                                    <p>Beasiswa, mentorship, dan program magang khusus untuk mendorong perempuan berkarier di bidang teknologi</p>
+                                </div>
+                            </div>
+                            <div class="action-step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Regulasi Protektif</h4>
+                                    <p>Undang-undang dan kebijakan yang melindungi perempuan dari kekerasan berbasis gender di ruang digital</p>
+                                </div>
+                            </div>
+                            <div class="action-step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Kolaborasi Multi-Pihak</h4>
+                                    <p>Kemitraan strategis antara pemerintah, swasta, dan civil society untuk mewujudkan ekosistem teknologi yang inklusif</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2>🔮 Visi Masa Depan Digital yang Setara</h2>
+                    <p>Teknologi bukan hanya alat, tetapi juga harapan bagi perempuan untuk mewujudkan potensi penuh mereka. Hari Perempuan Internasional 2023 adalah pengingat bahwa kesetaraan gender bukanlah cita-cita yang bisa ditunda. Dalam dunia digital yang terus berkembang, perempuan harus menjadi bagian dari narasi ini—bukan sebagai penonton, tetapi sebagai aktor utama yang membentuk masa depan.</p>
+
+                    <div class="conclusion-highlight">
+                        <h3>💡 Pesan Utama</h3>
+                        <p><strong>Kesetaraan gender dalam teknologi bukan hanya soal keadilan, tetapi juga kunci untuk menciptakan inovasi yang lebih baik, solusi yang lebih komprehensif, dan masa depan digital yang berkelanjutan untuk semua.</strong></p>
+                    </div>
+
+                    <div class="cta-section">
+                        <h2>🚀 Bergabunglah dalam Gerakan Perubahan!</h2>
+                        <p>Mari bersama-sama mewujudkan dunia digital yang setara. Bergabunglah dengan Generation Girl dan jadilah bagian dari solusi untuk mengatasi ketimpangan gender di bidang teknologi!</p>
+                        <div class="cta-buttons">
+                            <a href="index.html#produk" class="btn-cta primary">
+                                <i class="fas fa-rocket"></i> Bergabung Sekarang
+                            </a>
+                            <a href="register.html" class="btn-cta secondary">
+                                <i class="fas fa-user-plus"></i> Daftar Program STEM
+                            </a>
+                        </div>
+                        <div class="cta-benefits">
+                            <div class="benefit">✅ Pendidikan Teknologi Berkelanjutan</div>
+                            <div class="benefit">✅ Mentorship dari Praktisi Berpengalaman</div>
+                            <div class="benefit">✅ Jaringan Komunitas Perempuan Tech</div>
+                            <div class="benefit">✅ Peluang Karier di Industri Digital</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="article-tags">
+                    <span class="tag">Kesetaraan Gender</span>
+                    <span class="tag">Teknologi</span>
+                    <span class="tag">Digital Divide</span>
+                    <span class="tag">STEM</span>
+                    <span class="tag">Pemberdayaan Perempuan</span>
+                    <span class="tag">Inovasi</span>
+                    <span class="tag">AI</span>
+                    <span class="tag">Hari Perempuan Internasional</span>
+                </div>
+
+                <div class="article-share">
+                    <h4>📢 Bagikan Artikel:</h4>
+                    <div class="share-buttons">
+                        <a href="#" class="share-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="share-btn twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="share-btn linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="share-btn whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="share-btn telegram"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Related Articles -->
+            <section class="related-articles">
+                <h3>📚 Artikel Terkait</h3>
+                <div class="related-grid">
+                    <div class="related-card">
+                        <img src="images/career-article.jpg" alt="Career Development" style="width:100%; height:120px; object-fit:cover;">
+                        <h4><a href="artikel-career.html">Strategi Career Development di Era Digital</a></h4>
+                        <p>Tips praktis membangun karir teknologi yang berkelanjutan untuk perempuan...</p>
+                        <span class="read-time">5 menit baca</span>
+                    </div>
+                    <div class="related-card">
+                        <img src="images/leadership-article.jpg" alt="Women Leadership" style="width:100%; height:120px; object-fit:cover;">
+                        <h4><a href="artikel-leadership.html">Women Leadership in Tech Companies</a></h4>
+                        <p>Bagaimana memimpin tim teknologi dengan gaya kepemimpinan feminin...</p>
+                        <span class="read-time">7 menit baca</span>
+                    </div>
+                    <div class="related-card">
+                        <img src="images/success-story.jpg" alt="Success Stories" style="width:100%; height:120px; object-fit:cover;">
+                        <h4><a href="artikel-success-story.html">Success Stories: From Zero to Tech Hero</a></h4>
+                        <p>Inspirasi dari alumni yang berhasil berkarir di perusahaan teknologi top...</p>
+                        <span class="read-time">6 menit baca</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>&copy; 2025 Generation Girl Indonesia. Design by: <strong>Elvira Rahmadewi</strong> | Empowering Women in STEM</p>
+        </footer>
+    </div>
+
+    <!-- Add the auth system script -->
+    <script src="auth-script.js"></script>
+    <script src="script.js"></script>
+    
+    <!-- Initialize auth system for this page -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if user is logged in and update UI accordingly
+            if (window.authSystem) {
+                const userData = window.authSystem.getUserData();
+                const userMenu = document.getElementById('userMenu');
+                const welcomeText = document.getElementById('welcomeText');
+                
+                if (userData && userMenu && welcomeText) {
+                    userMenu.style.display = 'block';
+                    welcomeText.textContent = `Welcome, ${userData.first_name}! 👋`;
+                } else if (userMenu) {
+                    userMenu.style.display = 'none';
+                }
+            }
+        });
+    </script>
+</body>
+</html>

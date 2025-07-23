@@ -1,0 +1,698 @@
+/* Article Content Styling - Professional & Clean */
+/* Article Content Styling - Clean News Layout */
+.main-content {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+    background: #ffffff;
+    min-height: 100vh;
+    font-family: 'playfair', 'Arial', sans-serif;
+}
+
+.article-content {
+    background: #ffffff;
+    line-height: 1.7;
+}
+
+/* Article Header */
+.article-header {
+    padding: 2rem 0 3rem 0;
+    text-align: left;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 2rem;
+}
+
+.article-category {
+    display: inline-block;
+    background: #1976d2;
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.article-title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    line-height: 1.3;
+    color: #1a1a1a;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+}
+
+.article-meta {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: #666;
+    flex-wrap: wrap;
+}
+
+.article-meta span {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/* Article Image */
+.article-image {
+    margin: 2rem 0;
+    text-align: center;
+}
+
+.article-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.article-image figcaption {
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 0.8rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Article Body */
+.article-body {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #333;
+    text-align: justify;
+}
+
+/* Lead Paragraph */
+.lead {
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    text-align: justify;
+    border-left: 4px solid #1976d2;
+    padding-left: 1.5rem;
+    font-style: italic;
+}
+
+/* Headings */
+.article-body h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin: 2.5rem 0 1.2rem 0;
+    line-height: 1.3;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+}
+
+.article-body h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #333;
+    margin: 2rem 0 1rem 0;
+    line-height: 1.4;
+}
+
+.article-body h4 {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #333;
+    margin: 1.5rem 0 0.8rem 0;
+}
+
+/* Paragraphs */
+.article-body p {
+    margin-bottom: 1.5rem;
+    text-align: justify;
+    font-weight: 400;
+    color: #333;
+}
+
+/* Emphasis styling for italics */
+.article-body em,
+.article-body i {
+    font-style: italic;
+    color: #1976d2;
+    font-weight: 500;
+}
+
+/* Strong text */
+.article-body strong,
+.article-body b {
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+/* Blockquotes */
+blockquote {
+    background: #f8f9fa;
+    border-left: 4px solid #1976d2;
+    padding: 1.5rem;
+    margin: 2rem 0;
+    border-radius: 0 8px 8px 0;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #555;
+}
+
+/* Stats Highlight - Simple and Clean */
+.stats-highlight {
+    background: #f5f7fa;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2.5rem 0;
+    border: 1px solid #e0e6ed;
+}
+
+.stats-highlight h3 {
+    color: #1a1a1a;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.stat-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: #1976d2;
+}
+
+.stat-desc {
+    font-size: 0.9rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* Innovation Examples - Clean Cards */
+.innovation-examples {
+    margin: 2.5rem 0;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.innovation-examples h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #1a1a1a;
+    font-size: 1.3rem;
+}
+
+.innovation-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.innovation-item {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 6px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.innovation-icon {
+    width: 60px;
+    height: 60px;
+    background: #1976d2;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem auto;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.innovation-item h4 {
+    color: #1a1a1a;
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+}
+
+.innovation-item p {
+    color: #666;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Protection Measures - Simple List */
+.protection-measures {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2.5rem 0;
+    border-left: 4px solid #e74c3c;
+}
+
+.protection-measures h3 {
+    color: #e74c3c;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.protection-list {
+    list-style: none;
+    padding: 0;
+}
+
+.protection-list li {
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.protection-list li:last-child {
+    border-bottom: none;
+}
+
+.protection-list strong {
+    color: #e74c3c;
+    font-weight: 600;
+}
+
+/* Impact Analysis - Simple Cards */
+.impact-analysis {
+    margin: 2.5rem 0;
+}
+
+.impact-analysis h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+    font-size: 1.3rem;
+}
+
+.impact-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.impact-card {
+    background: #f8f9fa;
+    padding: 1.5rem;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+    border-top: 3px solid #1976d2;
+}
+
+.impact-card h4 {
+    color: #1a1a1a;
+    margin-bottom: 0.8rem;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.impact-card p {
+    color: #666;
+    line-height: 1.5;
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* Action Plan - Simple Steps */
+.action-plan {
+    margin: 2.5rem 0;
+}
+
+.action-plan h3 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #1a1a1a;
+    font-size: 1.3rem;
+}
+
+.action-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.action-step {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 1.5rem;
+    background: #f8f9fa;
+    border-radius: 6px;
+    border-left: 4px solid #1976d2;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background: #1976d2;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+    flex-shrink: 0;
+}
+
+.step-content h4 {
+    color: #1a1a1a;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.step-content p {
+    color: #666;
+    margin: 0;
+    line-height: 1.5;
+    font-size: 0.95rem;
+}
+
+/* Conclusion Highlight */
+.conclusion-highlight {
+    background: #e8f5e8;
+    padding: 2rem;
+    border-radius: 8px;
+    margin: 2.5rem 0;
+    border-left: 4px solid #4caf50;
+    text-align: center;
+}
+
+.conclusion-highlight h3 {
+    color: #2e7d32;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.conclusion-highlight p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin: 0;
+    color: #2e7d32;
+    font-weight: 500;
+}
+
+/* CTA Section */
+.cta-section {
+    background: #1976d2;
+    padding: 3rem 2rem;
+    border-radius: 8px;
+    margin: 2.5rem 0;
+    color: white;
+    text-align: center;
+}
+
+.cta-section h2 {
+    color: white;
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+
+.cta-section > p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+}
+
+.cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.btn-cta {
+    padding: 0.8rem 1.5rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s ease;
+    min-width: 160px;
+    justify-content: center;
+}
+
+.btn-cta.primary {
+    background: white;
+    color: #1976d2;
+}
+
+.btn-cta.secondary {
+    background: transparent;
+    color: white;
+    border: 2px solid white;
+}
+
+.btn-cta:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.cta-benefits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.benefit {
+    background: rgba(255,255,255,0.1);
+    padding: 0.8rem;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Article Tags */
+.article-tags {
+    padding: 2rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    border-top: 1px solid #e0e0e0;
+    margin-top: 2rem;
+}
+
+.tag {
+    background: #e3f2fd;
+    color: #1976d2;
+    padding: 0.4rem 0.8rem;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    border: 1px solid #bbdefb;
+}
+
+/* Article Share */
+.article-share {
+    padding: 1.5rem 0;
+    border-top: 1px solid #e0e0e0;
+    text-align: center;
+}
+
+.article-share h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.share-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.share-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.share-btn.facebook { background: #3b5998; }
+.share-btn.twitter { background: #1da1f2; }
+.share-btn.linkedin { background: #0077b5; }
+.share-btn.whatsapp { background: #25d366; }
+.share-btn.telegram { background: #0088cc; }
+
+.share-btn:hover {
+    opacity: 0.8;
+    transform: translateY(-1px);
+}
+
+/* Related Articles */
+.related-articles {
+    margin: 3rem 0;
+    padding: 2rem;
+    background: #f8f9fa;
+    border-radius: 8px;
+    border: 1px solid #e0e0e0;
+}
+
+.related-articles h3 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #1a1a1a;
+    font-size: 1.3rem;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.related-card {
+    background: white;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.related-card img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+}
+
+.related-card h4 {
+    padding: 1rem 1rem 0.5rem 1rem;
+    margin: 0;
+}
+
+.related-card h4 a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.related-card h4 a:hover {
+    color: #1976d2;
+}
+
+.related-card p {
+    padding: 0 1rem;
+    color: #666;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    margin-bottom: 0.8rem;
+}
+
+.read-time {
+    padding: 0 1rem 1rem 1rem;
+    color: #999;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .main-content {
+        padding: 1rem 0.8rem;
+    }
+    
+    .article-title {
+        font-size: 1.8rem;
+    }
+    
+    .article-meta {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    
+    .lead {
+        font-size: 1.05rem;
+        padding-left: 1rem;
+    }
+    
+    .article-body {
+        font-size: 1rem;
+    }
+    
+    .article-body h2 {
+        font-size: 1.3rem;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .action-step {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+    
+    .stats-grid,
+    .innovation-grid,
+    .impact-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-section {
+        padding: 2rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .article-title {
+        font-size: 1.6rem;
+    }
+    
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .article-body h2 {
+        font-size: 1.2rem;
+    }
+    
+    .innovation-examples,
+    .protection-measures,
+    .cta-section {
+        padding: 1.5rem;
+    }
+}
