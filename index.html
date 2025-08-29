@@ -26,8 +26,8 @@
                         <li><a href="#profile">Profile</a></li>
                         <li><a href="#visi-misi">Visi dan Misi</a></li>
                         <li><a href="#produk">Produk Kami</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
                         <li><a href="#kontak">Kontak</a></li>
-                        <li><a href="#about">About Us</a></li>
                         <li id="userMenu" style="display: none;">
                             <span id="welcomeText" class="welcome-text"></span>
                             <button onclick="authSystem.logout()" id="logoutBtn" class="auth-btn logout-btn">
@@ -42,26 +42,29 @@
         <!-- Sidebar -->
         <aside class="sidebar">
             <div class="sidebar-section">
-                <h3>Artikel</h3>
+                <h3>📚 Artikel</h3>
                 <ul class="artikel-list">
-                    <li><a href="artikel-teknologi.html">Teknologi & Innovation</a></li>
-                    <li><a href="artikel-career.html">Career Development</a></li>
-                    <li><a href="artikel-leadership.html">Women Leadership</a></li>
-                    <li><a href="artikel-research.html">Research & Science</a></li>
-                    <li><a href="#">Success Stories</a></li>
-                    <li><a href="#">Tips & Tricks STEM</a></li>
-                    <li><a href="#">Berita Terkini</a></li>
+                    <li><a href="artikel-teknologi.html"><i class="fas fa-laptop-code"></i> Teknologi & Innovation</a></li>
+                    <li><a href="artikel-career.html"><i class="fas fa-chart-line"></i> Career Development</a></li>
+                    <li><a href="artikel-leadership.html"><i class="fas fa-crown"></i> Women Leadership</a></li>
+                    <li><a href="artikel-research.html"><i class="fas fa-microscope"></i> Research & Science</a></li>
+                    <li><a href="#"><i class="fas fa-star"></i> Success Stories</a></li>
+                    <li><a href="#"><i class="fas fa-lightbulb"></i> Tips & Tricks STEM</a></li>
+                    <li><a href="#"><i class="fas fa-newspaper"></i> Berita Terkini</a></li>
                 </ul>
             </div>
+            
             <div class="sidebar-section">
+                <h3>🔗 Quick Links</h3>
                 <ul class="menu-links">
                     <li><a href="#events"><i class="fas fa-calendar-alt"></i> Event</a></li>
                     <li><a href="#gallery"><i class="fas fa-images"></i> Gallery</a></li>
-                    <li><a href="#partners"><i class="fas fa-users"></i> Klien</a></li>
+                    <li><a href="#partners"><i class="fas fa-handshake"></i> Partners</a></li>
                     <li><a href="login.html"><i class="fas fa-sign-in-alt"></i> Login</a></li>
                 </ul>
+                
                 <div class="login-section">
-                    <h4><i class="fas fa-user"></i> Area Login</h4>
+                    <h4><i class="fas fa-user-circle"></i> Area Login</h4>
                     <div class="auth-buttons">
                         <a href="login.html" class="auth-btn sign-in">
                             <i class="fas fa-sign-in-alt"></i> Sign in
@@ -77,7 +80,7 @@
         <!-- Main Content -->
         <main class="main-content">
             <!-- Hero Section -->
-            <section id="hero" class="content-section">
+            <section id="hero" class="content-section hero-section">
                 <div class="hero-content-wrapper">
                     <h1 class="hero-title">
                         Next Generation of <span class="highlight">Future</span><br>
@@ -85,14 +88,16 @@
                         <span class="starts-here">Starts Here</span>
                     </h1>
                     <p class="hero-subtitle">Memberdayakan perempuan Indonesia untuk menjadi pemimpin masa depan di bidang Science, Technology, Engineering & Mathematics</p>
+                    
                     <div class="hero-buttons">
-                        <a href="#programs" class="btn-primary">
+                        <a href="#produk" class="btn-primary">
                             <i class="fas fa-rocket"></i> Mulai Journey
                         </a>
                         <a href="komunitas.html" class="btn-secondary">
                             <i class="fas fa-users"></i> Join Community
                         </a>
                     </div>
+                    
                     <div class="hero-stats">
                         <div class="stat-item">
                             <h3>2500+</h3>
@@ -113,12 +118,12 @@
             <!-- Kata Pengantar -->
             <section id="pengantar" class="content-section">
                 <div class="intro-content">
-                    <h2 class="section-title">Selamat Datang</h2>
+                    <h2 class="section-title">🌟 Selamat Datang</h2>
                     <div class="intro-text">
                         <p class="lead-text">Generation Girl Medan adalah platform transformatif yang menghadirkan revolusi dalam pemberdayaan perempuan di bidang STEM.</p>
                         <p>Kami percaya bahwa setiap perempuan Indonesia memiliki potensi luar biasa untuk menjadi pemimpin teknologi masa depan. Melalui program-program inovatif dan komunitas yang mendukung, kami berkomitmen untuk menciptakan ekosistem yang memungkinkan setiap perempuan untuk berkembang, berinovasi, dan memimpin dalam era digital.</p>
                         <div class="signature">
-                            <strong>Tim Generation Girl Medan</strong>
+                            <strong>💜 Tim Generation Girl Medan</strong>
                         </div>
                     </div>
                 </div>
@@ -126,29 +131,30 @@
 
             <!-- Profile Perusahaan -->
             <section id="profile" class="content-section">
-                <div class="about-grid">
-                    <div class="about-content">
-                        <h2 class="section-title">Profile Perusahaan</h2>
-                        <h3>Sejarah Singkat</h3>
-                        <p>Generation Girl Medan didirikan pada tahun 2020 dengan visi menciptakan ekosistem pemberdayaan perempuan di bidang STEM. Berawal dari keprihatinan terhadap rendahnya representasi perempuan dalam industri teknologi Indonesia.</p>
-                        <h3>Bidang Usaha</h3>
-                        <ul class="about-list">
-                            <li>Pelatihan coding dan programming intensif</li>
-                            <li>Program mentorship dengan industry leaders</li>
-                            <li>Pengembangan soft skills dan leadership</li>
-                            <li>Job placement dan career guidance</li>
-                            <li>Community building dan networking</li>
-                        </ul>
+                <div class="about-content">
+                    <h2 class="section-title">🏢 Profile Perusahaan</h2>
+                    
+                    <div class="about-card">
+                        <h3><i class="fas fa-history"></i> Sejarah</h3>
+                        <p>Generation Girl Medan berdiri pada tahun 2023 dengan tujuan membangun ekosistem pemberdayaan perempuan di bidang STEM (Science, Technology, Engineering, and Mathematics). Organisasi ini lahir dari kepedulian terhadap minimnya partisipasi perempuan dalam industri teknologi di Indonesia dan berkomitmen untuk menciptakan akses yang lebih setara bagi generasi muda perempuan agar dapat berkembang dalam bidang tersebut.</p>
                     </div>
-                    <div class="about-image">
-                        <img src="images/GenG-team.JPG" alt="Generation Girl Team">
+
+                    <div class="about-card">
+                        <h3><i class="fas fa-tasks"></i> Program Kegiatan</h3>
+                        <ul class="about-list">
+                            <li><i class="fas fa-code"></i> <strong>Pelatihan Intensif Coding & Programming:</strong> Menyediakan kelas teknis yang mendalam untuk meningkatkan keterampilan digital peserta.</li>
+                            <li><i class="fas fa-users"></i> <strong>Program Mentorship Profesional:</strong> Menghubungkan peserta dengan para pemimpin industri untuk bimbingan karier dan pengembangan diri.</li>
+                            <li><i class="fas fa-comments"></i> <strong>Pengembangan Soft Skills & Kepemimpinan:</strong> Melatih komunikasi, manajemen waktu, kerja tim, dan kepemimpinan untuk membentuk profesional yang tangguh.</li>
+                            <li><i class="fas fa-briefcase"></i> <strong>Penyaluran Kerja & Bimbingan Karier:</strong> Memberikan arahan serta dukungan dalam mempersiapkan karier di dunia industri teknologi.</li>
+                            <li><i class="fas fa-heart"></i> <strong>Pembangunan Komunitas & Jejaring:</strong> Membangun komunitas perempuan di bidang STEM yang saling mendukung, berkolaborasi, dan tumbuh bersama.</li>
+                        </ul>
                     </div>
                 </div>
             </section>
 
             <!-- Visi & Misi -->
             <section id="visi-misi" class="content-section">
-                <h2 class="section-title">Visi & Misi</h2>
+                <h2 class="section-title">🎯 Visi & Misi</h2>
                 <div class="vm-grid">
                     <div class="vision-card">
                         <div class="vm-icon">
@@ -157,6 +163,7 @@
                         <h3>VISI</h3>
                         <p>Menjadi platform terdepan dalam menciptakan generasi perempuan Indonesia yang unggul dan berpengaruh di bidang STEM, serta memimpin transformasi digital menuju Indonesia yang lebih inovatif dan inklusif.</p>
                     </div>
+                    
                     <div class="mission-card">
                         <div class="vm-icon">
                             <i class="fas fa-bullseye"></i>
@@ -172,12 +179,254 @@
                 </div>
             </section>
 
-         
+            <!-- ================================ -->
+            <!-- PRODUK KAMI - ENHANCED SECTION -->
+            <!-- ================================ -->
+            <section id="produk" class="content-section">
+                <div class="section-header">
+                    <h2 class="section-title">💼 Produk Kami</h2>
+                    <p class="section-subtitle">Program Unggulan Generation Girl Medan</p>
+                    <p class="section-description">
+                        Kami menawarkan berbagai program unggulan yang dirancang khusus untuk memberdayakan perempuan dalam bidang STEM melalui pendekatan yang komprehensif dan inovatif.
+                    </p>
+                </div>
 
-            <!-- Gallery & Events -->
-             <!-- Events Section -->
+                <div class="produk-grid">
+                    <!-- Bootcamp Coding -->
+                    <div class="produk-card" data-category="technical">
+                        <div class="produk-header">
+                            <div class="produk-icon coding">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <div class="produk-badge">POPULER</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Bootcamp Coding</h3>
+                            <p class="produk-subtitle">Full-Stack Development Intensif</p>
+                            <p>Program intensif belajar coding dari dasar hingga mahir, didampingi mentor profesional di bidang teknologi dengan kurikulum industry-ready.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">HTML/CSS</span>
+                                <span class="feature-tag">JavaScript</span>
+                                <span class="feature-tag">React</span>
+                                <span class="feature-tag">Node.js</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>12 Minggu</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Max 20 peserta</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Daftar Sekarang</a>
+                        </div>
+                    </div>
+
+                    <!-- Kelas Soft Skills -->
+                    <div class="produk-card" data-category="soft-skills">
+                        <div class="produk-header">
+                            <div class="produk-icon soft-skills">
+                                <i class="fas fa-chalkboard-teacher"></i>
+                            </div>
+                            <div class="produk-badge">RECOMMENDED</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Kelas Soft Skills</h3>
+                            <p class="produk-subtitle">Leadership & Communication Skills</p>
+                            <p>Pelatihan komunikasi, kepemimpinan, dan problem solving untuk menunjang karier di dunia STEM dengan mentor berpengalaman.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">Public Speaking</span>
+                                <span class="feature-tag">Leadership</span>
+                                <span class="feature-tag">Teamwork</span>
+                                <span class="feature-tag">Problem Solving</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>8 Minggu</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Max 15 peserta</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Daftar Sekarang</a>
+                        </div>
+                    </div>
+
+                    <!-- Mentorship & Networking -->
+                    <div class="produk-card" data-category="networking">
+                        <div class="produk-header">
+                            <div class="produk-icon networking">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <div class="produk-badge">EXCLUSIVE</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Mentorship & Networking</h3>
+                            <p class="produk-subtitle">1-on-1 Professional Guidance</p>
+                            <p>Program mentoring 1-on-1 dan networking dengan para pemimpin industri serta alumni sukses untuk pengembangan karier yang berkelanjutan.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">1-on-1 Mentoring</span>
+                                <span class="feature-tag">Industry Leaders</span>
+                                <span class="feature-tag">Career Guidance</span>
+                                <span class="feature-tag">Alumni Network</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6 Bulan</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Personal</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Daftar Sekarang</a>
+                        </div>
+                    </div>
+
+                    <!-- Penyaluran Kerja -->
+                    <div class="produk-card" data-category="career">
+                        <div class="produk-header">
+                            <div class="produk-icon career">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <div class="produk-badge">FREE</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Penyaluran Kerja</h3>
+                            <p class="produk-subtitle">Job Placement & Career Support</p>
+                            <p>Fasilitasi penyaluran kerja dan magang di perusahaan teknologi ternama bagi peserta terbaik dengan success rate tinggi.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">Job Matching</span>
+                                <span class="feature-tag">CV Review</span>
+                                <span class="feature-tag">Interview Prep</span>
+                                <span class="feature-tag">Follow-up</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-percentage"></i>
+                                    <span>85% Success Rate</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-building"></i>
+                                    <span>100+ Partner</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Mulai Pencarian</a>
+                        </div>
+                    </div>
+
+                    <!-- Komunitas STEM -->
+                    <div class="produk-card" data-category="community">
+                        <div class="produk-header">
+                            <div class="produk-icon community">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="produk-badge">COMMUNITY</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Komunitas STEM</h3>
+                            <p class="produk-subtitle">Supportive Women Community</p>
+                            <p>Komunitas perempuan STEM untuk saling berbagi, belajar, dan tumbuh bersama dalam ekosistem yang suportif dan inspiratif.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">Discussion Forum</span>
+                                <span class="feature-tag">Study Groups</span>
+                                <span class="feature-tag">Events</span>
+                                <span class="feature-tag">Resources</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>2500+ Members</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>Weekly Events</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Bergabung</a>
+                        </div>
+                    </div>
+
+                    <!-- Digital Marketing for Women -->
+                    <div class="produk-card" data-category="marketing">
+                        <div class="produk-header">
+                            <div class="produk-icon marketing">
+                                <i class="fas fa-bullhorn"></i>
+                            </div>
+                            <div class="produk-badge">NEW</div>
+                        </div>
+                        <div class="produk-content">
+                            <h3>Digital Marketing</h3>
+                            <p class="produk-subtitle">Marketing for Tech Women</p>
+                            <p>Program khusus digital marketing untuk perempuan di bidang teknologi, dari personal branding hingga business development.</p>
+                            <div class="produk-features">
+                                <span class="feature-tag">Social Media</span>
+                                <span class="feature-tag">Content Strategy</span>
+                                <span class="feature-tag">Analytics</span>
+                                <span class="feature-tag">Personal Branding</span>
+                            </div>
+                            <div class="produk-meta">
+                                <div class="meta-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>6 Minggu</span>
+                                </div>
+                                <div class="meta-item">
+                                    <i class="fas fa-trophy"></i>
+                                    <span>Certificate</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="produk-footer">
+                            <a href="#" class="btn-produk">Coming Soon</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Program Statistics -->
+                <div class="produk-stats">
+                    <div class="stats-container">
+                        <h3 class="stats-title">📊 Program Statistics</h3>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-number">2500+</div>
+                                <div class="stat-label">Alumni</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">95%</div>
+                                <div class="stat-label">Job Placement</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">4.8/5</div>
+                                <div class="stat-label">Rating</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">50+</div>
+                                <div class="stat-label">Industry Partners</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Gallery & Events (Dirapihkan) -->
             <section id="gallery" class="content-section">
-                <h2 class="section-title">Events</h2>
+                <h2 class="section-title">📸 Gallery & Events</h2>
+                
                 <!-- Upcoming Events -->
                 <div class="events-section">
                     <h3 class="subsection-title">
@@ -202,7 +451,7 @@
                                 <a href="#" class="btn-event">Register Now</a>
                             </div>
                         </div>
-                       
+
                         <div class="event-highlight">
                             <div class="event-date">
                                 <span class="day">22</span>
@@ -218,46 +467,12 @@
                                     <span class="tag">Entrepreneurship</span>
                                     <span class="tag">Limited Seats</span>
                                 </div>
-                                <a href="#" class="btn-event">Apply Now</a>
+                                <a href="#" class="btn-event">Register Now</a>
                             </div>
                         </div>
                     </div>
                 </div>
 
-            <section id="gallery" class="content-section">
-                <h2 class="section-title">Gallery</h2>
-                <div class="events-grid">
-                    <div class="event-card">
-                        <div class="event-image">
-                            <img src="images/tech-talk.JPG" alt="Tech Talk">
-                        </div>
-                        <div class="event-content">
-                            <h3>Women in Tech Talk</h3>
-                            <p>Diskusi mendalam tentang tantangan dan peluang perempuan di industri teknologi.</p>
-                        </div>
-                    </div>
-                    <div class="event-card">
-                        <div class="event-image">
-                            <img src="images/hackathon.jpg" alt="Hackathon">
-                        </div>
-                        <div class="event-content">
-                            <h3>Female Developer Hackathon</h3>
-                            <p>Kompetisi 48 jam untuk mengembangkan solusi teknologi inovatif.</p>
-                        </div>
-                    </div>
-                    <div class="event-card">
-                        <div class="event-image">
-                            <img src="images/alumni.JPG" alt="Networking">
-                        </div>
-                        <div class="event-content">
-                            <h3>Alumni Networking Night</h3>
-                            <p>Malam networking eksklusif untuk alumni Generation Girl.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            
                 <!-- Regular Programs -->
                 <div class="programs-section">
                     <h3 class="subsection-title">
@@ -274,6 +489,7 @@
                                 <p>Intensive coding sessions untuk Full-Stack Development</p>
                             </div>
                         </div>
+                        
                         <div class="program-schedule">
                             <div class="schedule-icon">
                                 <i class="fas fa-comments"></i>
@@ -284,6 +500,7 @@
                                 <p>Diskusi mingguan dengan industry experts dan female leaders</p>
                             </div>
                         </div>
+                        
                         <div class="program-schedule">
                             <div class="schedule-icon">
                                 <i class="fas fa-users"></i>
@@ -294,6 +511,7 @@
                                 <p>Workshop hands-on tentang teknologi terbaru dan skill development</p>
                             </div>
                         </div>
+                        
                         <div class="program-schedule">
                             <div class="schedule-icon">
                                 <i class="fas fa-handshake"></i>
@@ -306,6 +524,7 @@
                         </div>
                     </div>
                 </div>
+
                 <!-- Past Events Gallery -->
                 <div class="gallery-section">
                     <h3 class="subsection-title">
@@ -328,6 +547,7 @@
                                 <p>Diskusi mendalam tentang tantangan dan peluang perempuan di industri teknologi dengan CEO dari berbagai startup unicorn.</p>
                             </div>
                         </div>
+                        
                         <div class="event-card">
                             <div class="event-image">
                                 <img src="images/hackathon.jpg" alt="Hackathon">
@@ -344,6 +564,7 @@
                                 <p>Kompetisi 48 jam untuk mengembangkan solusi teknologi inovatif. Tim pemenang mendapat funding dan mentorship.</p>
                             </div>
                         </div>
+                        
                         <div class="event-card">
                             <div class="event-image">
                                 <img src="images/alumni.JPG" alt="Networking">
@@ -360,56 +581,9 @@
                                 <p>Malam networking eksklusif untuk alumni Generation Girl dengan perusahaan-perusahaan tech terkemuka.</p>
                             </div>
                         </div>
-                        <div class="event-card">
-                            <div class="event-image">
-                                <img src="images/GenG-team.JPG" alt="Workshop">
-                                <div class="event-overlay">
-                                    <span class="event-badge">Sep 2024</span>
-                                </div>
-                            </div>
-                            <div class="event-content">
-                                <h4>Leadership Workshop</h4>
-                                <p class="event-meta">
-                                    <i class="fas fa-users"></i> 80+ Leaders •
-                                    <i class="fas fa-chart-line"></i> Career Growth
-                                </p>
-                                <p>Workshop intensif tentang leadership skills untuk perempuan dalam industri teknologi dan STEM.</p>
-                            </div>
-                        </div>
-                        <div class="event-card">
-                            <div class="event-image">
-                                <img src="images/tech-talk.JPG" alt="Data Science">
-                                <div class="event-overlay">
-                                    <span class="event-badge">Aug 2024</span>
-                                </div>
-                            </div>
-                            <div class="event-content">
-                                <h4>Data Science Bootcamp</h4>
-                                <p class="event-meta">
-                                    <i class="fas fa-users"></i> 120+ Participants •
-                                    <i class="fas fa-certificate"></i> 95% Completion
-                                </p>
-                                <p>Bootcamp 2 minggu intensif tentang Data Science, Machine Learning, dan AI dengan praktik langsung.</p>
-                            </div>
-                        </div>
-                        <div class="event-card">
-                            <div class="event-image">
-                                <img src="images/hackathon.jpg" alt="Career Fair">
-                                <div class="event-overlay">
-                                    <span class="event-badge">Jul 2024</span>
-                                </div>
-                            </div>
-                            <div class="event-content">
-                                <h4>Tech Career Fair</h4>
-                                <p class="event-meta">
-                                    <i class="fas fa-building"></i> 25+ Companies •
-                                    <i class="fas fa-handshake"></i> 200+ Matches
-                                </p>
-                                <p>Career fair khusus untuk perempuan di bidang teknologi dengan perusahaan-perusahaan multinasional.</p>
-                            </div>
-                        </div>
                     </div>
                 </div>
+
                 <!-- Event Statistics -->
                 <div class="event-stats">
                     <h3 class="subsection-title">
@@ -458,7 +632,7 @@
 
             <!-- Partners -->
             <section id="partners" class="content-section">
-                <h2 class="section-title">Partner & Klien</h2>
+                <h2 class="section-title">🤝 Partner & Klien</h2>
                 <div class="partners-grid">
                     <div class="partner-item">
                         <img src="images/Google-Logo_2ukz1kiy.webp" alt="Google">
@@ -484,27 +658,34 @@
                         <img src="images/SAP-Logo.svg-Gwiwl.webp" alt="SAP">
                         <h4>SAP</h4>
                     </div>
-                    <div class="partner-item">
-                        <img src="images/Lewagon-Logo_riyc7nas.webp" alt="Lewagon">
-                        <h4>Lewagon</h4>
-                    </div>
-                    <div class="partner-item">
-                        <img src="images/ITK-FbmRb.webp" alt="ITK">
-                        <h4>ITK</h4>
-                    </div>
                 </div>
             </section>
 
             <!-- Contact -->
             <section id="kontak" class="content-section">
-                <h2 class="section-title">Kontak Kami</h2>
+                <h2 class="section-title">📞 Kontak Kami</h2>
                 <div class="contact-grid">
                     <div class="contact-info">
-                        <p><i class="fas fa-envelope"></i> leadersmedan@generationgirl.org</p>
-                        <p><i class="fas fa-phone"></i> +62 21 2345 6789</p>
-                        <p><i class="fas fa-fax"></i> +62 21 2345 6790</p>
-                        <p><i class="fas fa-map-marker-alt"></i> Jl. Sudirman No. 123, Kota Medan 10250</p>
-                        <p><i class="fas fa-globe"></i> www.generationgirl.id</p>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>leadersmedan@generationgirl.org</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+62 21 2345 6789</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-fax"></i>
+                            <span>+62 21 2345 6790</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Jl. Sudirman No. 123, Kota Medan 10250</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>www.generationgirl.id</span>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -512,7 +693,7 @@
 
         <!-- Footer -->
         <footer class="footer">
-            <p>&copy; 2025 Generation Girl Medan. Design by: <strong>Elvira Rahmadewi</strong> | Empowering Women in STEM</p>
+            <p>&copy; 2025 Generation Girl Medan. Design by: <strong>Elvira Rahmadewi</strong> | Empowering Women in STEM 💜</p>
         </footer>
     </div>
 
@@ -523,9 +704,11 @@
             const userData = window.authSystem ? window.authSystem.getUserData() : null;
             const userMenu = document.getElementById('userMenu');
             const welcomeText = document.getElementById('welcomeText');
+            
             if (userData) {
                 userMenu.style.display = 'block';
                 welcomeText.textContent = `Welcome, ${userData.first_name}! 👋`;
+                
                 const urlParams = new URLSearchParams(window.location.search);
                 if (urlParams.get('logged_in') === 'true') {
                     if (typeof showToast === 'function') {

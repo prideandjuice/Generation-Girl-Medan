@@ -6,7 +6,7 @@
     padding: 2rem 1rem;
     background: #ffffff;
     min-height: 100vh;
-    font-family: 'playfair', 'Arial', sans-serif;
+    font-family:  'Playfair Display', Georgia, serif;
 }
 
 .article-content {
@@ -41,7 +41,7 @@
     margin: 1rem 0;
     line-height: 1.3;
     color: #1a1a1a;
-    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .article-meta {
@@ -49,7 +49,7 @@
     gap: 1.5rem;
     margin-top: 1.5rem;
     font-size: 0.9rem;
-    color: #666;
+    color: #000000;
     flex-wrap: wrap;
 }
 
@@ -109,7 +109,7 @@
     color: #1a1a1a;
     margin: 2.5rem 0 1.2rem 0;
     line-height: 1.3;
-    font-family: 'Arial', 'Helvetica', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 .article-body h3 {
